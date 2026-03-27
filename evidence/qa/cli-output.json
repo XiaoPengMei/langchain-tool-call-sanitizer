@@ -1,0 +1,27 @@
+{
+  "calls": [
+    {
+      "id": "call-valid",
+      "index": 0,
+      "name": "search_docs",
+      "argsText": "{\"query\":\"langchain\"}",
+      "argsJson": {
+        "query": "langchain"
+      },
+      "status": "valid",
+      "error": null
+    },
+    {
+      "id": "call-bad",
+      "index": 1,
+      "name": null,
+      "argsText": "{\"city\": \"SF\"",
+      "argsJson": null,
+      "status": "invalid",
+      "error": "missing function name"
+    }
+  ],
+  "warnings": [
+    "id:call-bad: missing function name"
+  ]
+}

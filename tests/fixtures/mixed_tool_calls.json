@@ -1,0 +1,17 @@
+[
+  {
+    "id": "call-valid",
+    "index": 0,
+    "function": {
+      "name": "search_docs",
+      "arguments": "{\"query\":\"langchain\"}"
+    }
+  },
+  {
+    "id": "call-bad",
+    "index": 1,
+    "function": {
+      "arguments": "{\"city\": \"SF\""
+    }
+  }
+]
